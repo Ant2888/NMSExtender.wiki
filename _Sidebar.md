@@ -6,7 +6,6 @@
 - [[Setting Up Visual Studio 2013]]
 - [[Cloning/Forking/Downloading The Repository]]
 - [[Setting Up NMSE]]
-- [[Compiling NMSE]]
 
 ### Making Your First Mod
 - [[Setting Up Your Project]]

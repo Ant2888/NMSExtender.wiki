@@ -8,6 +8,7 @@ In further tutorials you will be adding to this file so don't completely forget 
 
 ## Exports File
 You'll start by creating an exports.def file right in your project.
+
 ![exports](https://i.gyazo.com/2fb0ed9118f2d1fab49540f05ee39801.png)
 
 Than you'll fill the file with the following (be sure to change the name accordingly):

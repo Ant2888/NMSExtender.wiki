@@ -28,7 +28,7 @@
 ### Using In-Game Functions or Pointers
 - [[Understanding In Process Memory]]
 - [[Using VAManager]]
-- [[Finding/Using a portable AoB]]
+- [[Finding/Using a Portable AoB]]
 
 ### Using Xbyak
 - [[Learning Assembly]]

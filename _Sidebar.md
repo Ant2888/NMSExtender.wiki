@@ -1,2 +1,3 @@
 ### About
-* What is NMSE
+* [[Information]]
+* [[What is NMSE]]

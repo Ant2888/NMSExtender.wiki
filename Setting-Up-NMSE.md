@@ -14,5 +14,5 @@ After setting up your directory navigate to it and open NMSExtender.sln. It shou
 
 The solution will probably have some missing projects now and then. Unless you are missing: NMSE_Libs, NMSE_Core_1_0, NMSELauncher, or NoHUD, I wouldn't worry about it. You can just delete them.
 
-![DeletingMissingProj](https://i.gyazo.com/f043c6b67be2ad5124dedef60a8cf8c2.gif)
+![DeletingMissingProj](https://i.gyazo.com/6d90527d694ccfeafb12bbdfb7539794.gif)
 

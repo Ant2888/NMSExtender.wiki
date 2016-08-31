@@ -1,18 +1,21 @@
-### Setting Up The Directory
+## Setting Up The Directory
 
 So if you downloaded the repository, open the ZIP in whichever program you prefer and drag and drop it to whatever directory you want to work with it in. Otherwise the other methods you should already know where your directory is.
 
 ![SetupNMSE](https://i.gyazo.com/0d0fe0010cd1088829e072500d5862f2.gif)
 
-### Opening NMSE In Visual Studios
+## Opening NMSE In Visual Studios
 
 After setting up your directory navigate to it and open NMSExtender.sln. It should open up in Visual Studio 2013 (if not make sure you select 2013 specifically no other versions).
 
 ![OpeningNMSE](https://i.gyazo.com/8f225a545c57591b83823d79d56d9944.gif)
 
-## Note
+### Note
 
 The solution will probably have some missing projects now and then. Unless you are missing: NMSE_Libs, NMSE_Core_1_0, NMSELauncher, NMSE_steam, or NoHUD, I wouldn't worry about it. You can just delete them.
 
 ![DeletingMissingProj](https://i.gyazo.com/6d90527d694ccfeafb12bbdfb7539794.gif)
+
+## Compiling NMSE
+
 

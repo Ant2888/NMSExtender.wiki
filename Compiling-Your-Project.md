@@ -4,4 +4,4 @@ All you have to do is Build your project and it should make a binary file called
 
 ![dirimg](https://i.gyazo.com/7b2483dced8f82337a1874c8a22cadec.png)
 
-You can now use that DLL and place it into the NMSE folder inside of you \Binaries\ directory for No Man's Sky.
+You can now use that DLL and place it into the NMSE folder inside of your \Binaries\ directory for No Man's Sky.

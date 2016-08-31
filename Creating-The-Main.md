@@ -23,7 +23,7 @@ extern "C"
 };
 ```
 
-Now at this point your Main is technically functional but let's do a little bit of safe checking. It's usually a good idea to keep track of the handle. So adding that and a little MessageBox to come up to alert you that it has loaded we get this for our main function:
+Now at this point your Main is technically functional but let's do a little bit of safe checking. It's usually a good idea to keep track of the handle. So adding that and a little MessageBox to come up to alert you that it has loaded we get this for our main:
 
 ```cpp
 #include "NMSE_Core_1_0\ModAPI.h"

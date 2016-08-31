@@ -1,5 +1,4 @@
 ## About
-* [[Information]]
 * [[What is NMSE]]
 
 ## Tutorials (Beginner)

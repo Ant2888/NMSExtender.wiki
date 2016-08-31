@@ -35,7 +35,7 @@
 - [[Using The CodeGenerator]]
 - [[Using the Code]]
 
-### Using The Memory Patch
+### Memory Patching
 - [[Patching Memory]]
 - [[Using Xbyak To Return]]
 - [[Creating Custom Hooks]]

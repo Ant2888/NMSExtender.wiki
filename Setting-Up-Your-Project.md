@@ -6,10 +6,6 @@ So assuming you have done everything before this properly and you have NMSE setu
 
 In this section I will be simply showing how to setup your project. It won't really have any functionality other than to show how to properly make an NMSE compatible mod.
 
-###Note
-
-If you do not see a property page header, assume that you do not have to set that page up!
-
 ## Setting Up
 
 To start off let's create an empty, C++, project. I'll name it ExampleProject. To do this: Right-click Solution 'NMSExtender' -> Add -> New Project. Than create a project just like this.
@@ -29,6 +25,10 @@ Okay **please pay attention to this,** if you mess almost **ANY** of this portio
 This portion will be setting up EVERYTHING required to make sure your program compiles properly. It is split up into each section that matters.
 
 To start Right-click the project and go to "Properties"
+
+###Note
+
+If you do not see a property page header, assume that you do not have to set that page up!
 
 ### Configuration Manager
 

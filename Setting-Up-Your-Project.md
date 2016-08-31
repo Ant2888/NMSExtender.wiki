@@ -36,7 +36,7 @@ So to start the top of your "Properties" page most likely looks like this.
 
 ![configman](https://i.gyazo.com/25453b574a9d31cd5f0dab7abe1ebb23.png)
 
-Now the Active(Debug) is fine (if it doesn't say that change it to that, though it should). We want to change the "Platform" to x64. To do this simply click "Configuration Manager", Under Platform click "<New...>" for ExampleProject, select x64 (or create it if it asks you) and make sure the box is unchecked.
+Now the Active(Debug) is fine (if it doesn't say that change it to that, though it should). We want to change the "Platform" to x64. To do this simply click "Configuration Manager", Under Platform, next to ExampleProject, click "New..." than select x64 (or create it if it asks you) and make sure the box is unchecked.
 
 ![configsetup](https://i.gyazo.com/f4e0e9dc1f8b2d5dfb9d2ba97722ec61.gif)
 

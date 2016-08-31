@@ -6,9 +6,9 @@ So assuming you have done everything before this properly and you have NMSE setu
 
 In this section I will be simply showing how to setup your project. It won't really have any functionality other than to show how to properly make an NMSE compatible mod.
 
-#Note
+###Note
 
-If you do not see a property page show up, assume that you do not have to set that page up!
+If you do not see a property page header, assume that you do not have to set that page up!
 
 ## Setting Up
 

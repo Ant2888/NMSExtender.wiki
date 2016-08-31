@@ -18,3 +18,5 @@ LIBRARY "ExampleProject"
 EXPORTS
 OnStart
 ```
+
+And that's it. It is as simple as that.

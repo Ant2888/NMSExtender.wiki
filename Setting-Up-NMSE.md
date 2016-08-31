@@ -18,4 +18,8 @@ The solution will probably have some missing projects now and then. Unless you a
 
 ## Compiling NMSE
 
+Now that you have everything setup you should be able to build NMSE straight out of the box. You may get a few warnings but as long as there are no errors you should be good.
 
+Something you want to make sure you are doing is building in **Debug x64**. Sometimes it switches to release and, if it does, you simply have to switch it back.
+
+![SwitchingtoDebug](https://i.gyazo.com/3342b566b463374d28133a1285ff4338.png)

@@ -1,5 +1,6 @@
 ## About
-* [[What Is NMSE]]
+- [[What Is NMSE]]
+- [[How To Install]]
 
 ## Beginner Tutorials
 ### Getting Started

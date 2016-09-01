@@ -10,7 +10,7 @@ The crash happens because you are overwritting functions that are potentially be
 
 ## Be Careful When Using Some Globals
 
-Some globals such as global_Memory and local_Memory (it's a global it's just not called that) are used in methods statically (they are externed in the header so they are always define) and are then by definition NOT thread safe. 
+Some globals such as global_Memory and local_Memory (it's a global it's just not called that) are used in methods statically (they are externed in the header so they are always defined) and are then by definition NOT thread safe. 
 
 So whenever you are using something like those you need to avoid calling them outside of the loading function (OnStart) since other mods could be using it. This goes in hand with the first point as when you create a thread and return, NMSE than continues to load in the next mod in the iterator thus giving the possibility that both mods attempt to write into the same data at the same time.
 

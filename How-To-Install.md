@@ -10,16 +10,16 @@ I tend to be lazy and so the binaries folder might not _always_ be updated.
 
 Once you have downloaded NMSE all you have to do is navigate your No Man's Sky\Binaries folder. Drag and drop everything inside the NMSE rar into that folder and that's it!
 
-https://i.gyazo.com/5e76fc96773011df95b0f744dbd1677a.gif
+[nmse](https://i.gyazo.com/5e76fc96773011df95b0f744dbd1677a.gif)
 
 ## Installing Mods
 
 To install a mod, simply put the DLL into the NMSE folder.
 
-https://i.gyazo.com/30997a53c8707d9b1ed3eff765a45b92.gif
+[mods](https://i.gyazo.com/30997a53c8707d9b1ed3eff765a45b92.gif)
 
 ## Launch NMSE
 
 To launch NMSE simply click NMSELauncher and the game will boot up and load all your mods!
 
-https://i.gyazo.com/503b5e4eefac2eb1c177e20c2ba7d962.gif
+[launch](https://i.gyazo.com/503b5e4eefac2eb1c177e20c2ba7d962.gif)

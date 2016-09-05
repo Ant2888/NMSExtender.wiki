@@ -1,6 +1,6 @@
 This step in the process is actually very simple but very crucial.
 
-Without the exports file the linker has no idea what functions your DLL is going to provide. So we simply create an export of the OnStart method we make.
+Without the exports file the linker has no idea what functions your DLL is going to provide. So we simply create an export of the `OnStart` method we make.
 
 ### Note
 

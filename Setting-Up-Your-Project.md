@@ -1,6 +1,6 @@
 # Creating The Project
 
-So as far as making mods for the NMSE goes I would say this is probably one of the **MOST** important portions to make sure you follow correctly.
+As far as making mods for the NMSE goes, I would say this is probably one of the **MOST** important portions to make sure you follow correctly.
 
 So assuming you have done everything before this properly and you have NMSE setup and compiled than you are ready to start making your first mod!
 
